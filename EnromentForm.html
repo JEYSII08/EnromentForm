@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MPC Pre-Enrollment Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            padding: 30px;
+        }
+
+        .form-container {
+            width: 800px;
+            margin: auto;
+            background: white;
+            padding: 30px 40px;
+            border: 1px solid #ccc;
+        }
+
+        h2, h3, h4 {
+            text-align: center;
+            margin: 5px 0;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 6px;
+            margin: 5px 0 10px 0;
+            box-sizing: border-box;
+        }
+
+        .row {
+            display: flex;
+            gap: 15px;
+        }
+
+        .row .col {
+            flex: 1;
+        }
+
+        .section-title {
+            margin-top: 25px;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td {
+            border: 1px solid black; /* FIXED */
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+
+        .signature-section {
+            margin-top: 30px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .signature-box {
+            width: 45%;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-container">
+
+    <h3>MALLIG PLAINS COLLEGES, INC.</h3>
+    <h4>Casil, Mallig, Isabela</h4>
+    <h3>OFFICE OF THE REGISTRAR</h3>
+    <h2>PRE-ENROLLMENT FORM – COLLEGE & GRADUATE SCHOOL</h2>
+
+    <form>
+        <!-- Personal Information -->
+        <div class="row">
+            <div class="col">
+                <label>Last Name</label>
+                <input type="text" name="lastname">
+            </div>
+            <div class="col">
+                <label>Given Name</label>
+                <input type="text" name="firstname">
+            </div>
+            <div class="col">
+                <label>Middle Name</label>
+                <input type="text" name="middlename">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <label>LRN (New)</label>
+                <input type="text" name="lrn">
+            </div>
+            <div class="col">
+                <label>ID No. (Old)</label>
+                <input type="text" name="old_id">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <label>Semester</label>
+                <select name="semester">
+                    <option value=""/option>
+                    <option value="1st">1st Semester</option>
+                    <option value="2nd">2nd Semester</option>
+                    <option value="summer">Summer</option>
+                </select>
+            </div>
+            <div class="col">
+                <label>AY</label>
+                <input type="text" name="ay">
+            </div>
+            <div class="col">
+                <label>Course & Yr.</label>
+                <select name="course_year">
+                    <option value=""/option>
+                    <option value="BSIT-1">BSIT - 1st Year</option>
+                    <option value="BSIT-2">BSIT - 2nd Year</option>
+                    <option value="BSIT-3">BSIT - 3rd Year</option>
+                    <option value="BSIT-4">BSIT - 4th Year</option>
+                    <option value="BSA-1">BSA - 1st Year</option>
+                    <option value="BSA-2">BSA - 2nd Year</option>
+                    <option value="BSA-3">BSA - 3rd Year</option>
+                    <option value="BSA-4">BSA - 4th Year</option>
+                    <option value="BEED-1">BEED - 1st Year</option>
+                    <option value="BEED-2">BEED - 2nd Year</option>
+                    <option value="BEED-3">BEED - 3rd Year</option>
+                    <option value="BEED-4">BEED - 4th Year</option>
+                    <option value="BSED-1">BSED - 1st Year</option>
+                    <option value="BSED-2">BSED - 2nd Year</option>
+                    <option value="BSED-3">BSED - 3rd Year</option>
+                    <option value="BSED-4">BSED - 4th Year</option>
+                </select>
+            </div>
+            <div class="col">
+                <label>Major</label>
+                <input type="text" name="major">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <label>Birthplace</label>
+                <input type="text" name="birthplace">
+            </div>
+            <div class="col">
+                <label>Birthdate</label>
+                <input type="date" name="birthdate">
+            </div>
+            <div class="col">
+                <label>Tel No. / CP No.</label>
+                <input type="text" name="contact">
+            </div>
+        </div>
+
+        <label>Permanent Address</label>
+        <input type="text" name="address">
+
+        <label>Email Address</label>
+        <input type="email" name="email">
+
+        <label>Father’s Name</label>
+        <input type="text" name="father_name">
+
+        <label>Occupation (Father)</label>
+        <input type="text" name="father_occupation">
+
+        <label>Mother’s Name</label>
+        <input type="text" name="mother_name">
+
+        <label>Occupation (Mother)</label>
+        <input type="text" name="mother_occupation">
+
+        <label>If married, name of spouse</label>
+        <input type="text" name="spouse">
+
+        <label>If transient in Mallig, Name of Guardian/Landlord/Landlady</label>
+        <input type="text" name="guardian">
+
+        <label>Address</label>
+        <input type="text" name="guardian_address">
+
+        <!-- Educational Attainment -->
+        <div class="section-title">Educational Attainment</div>
+
+        <table>
+            <tr>
+                <th>Level</th>
+                <th>School</th>
+                <th>Year</th>
+                <th>Honors Received</th>
+            </tr>
+            <tr>
+                <td>Elementary</td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td>Secondary</td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td>College</td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+            </tr>
+        </table>
+
+        <!-- Admission Requirements -->
+        <div class="section-title">Admission Requirements</div>
+
+        <div class="requirements">
+            <label><input type="checkbox"> Form 138</label>
+            <label><input type="checkbox"> GRMC</label>
+            <label><input type="checkbox"> NCAE Result</label>
+            <label><input type="checkbox"> Barangay Certificate of Residency</label>
+            <label><input type="checkbox"> Photocopy of PSA Birth Certificate</label>
+            <label><input type="checkbox"> 2 pcs 2”x2” & 2 pcs 1”x1” Photo ID</label>
+            <label><input type="checkbox"> 1 Long Brown Envelope</label>
+        </div>
+
+        <div class="row">
+            <div class="col">
+                <label>Registration Date</label>
+                <input type="date">
+            </div>
+            <div class="col">
+                <label>Old / New / Transferee</label>
+                <input type="text">
+            </div>
+            <div class="col">
+                <label>Enrolled by</label>
+                <input type="text">
+            </div>
+        </div>
+
+        <p>
+            I certify that all information on this application are correct and complete.
+        </p>
+
+        <div class="signature-section">
+            <div class="signature-box">
+                <label>Interviewed by:</label>
+                <input type="text">
+                <br>Guidance Counselor
+            </div>
+
+            <div class="signature-box">
+                <label>Student’s Signature</label>
+                <input type="text">
+            </div>
+        </div>
+
+        <div class="signature-section" style="margin-top: 40px;">
+            <div class="signature-box">
+                <label>Advised by:</label>
+                <input type="text">
+                <br>Dean
+            </div>
+
+            <div class="signature-box">
+                <label>Enrolled and Approved by:</label>
+                <input type="text">
+                <br>Registrar
+            </div>
+        </div>
+    </form>
+
+</div>
+
+</body>
+</html>
